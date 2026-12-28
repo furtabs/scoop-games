@@ -1,13 +1,13 @@
 {
-    "version": "2609-382",
+    "version": "2612-106",
     "description": "A Nintendo GameCube and Wii emulator, with enhancements and Netplay. (development version)",
     "homepage": "https://dolphin-emu.org/",
     "license": {
         "identifier": "GPL-2.0-or-later",
         "url": "https://github.com/dolphin-emu/dolphin/blob/master/COPYING"
     },
-    "url": "https://dl.dolphin-emu.org/builds/4a/94/dolphin-master-2609-382-x64.7z",
-    "hash": "baf19cd64dc13f3cbfc5a0d15fce8fa98f9d4c2b0f31e769467fbcdbd35cc9e6",
+    "url": "https://dl.dolphin-emu.org/builds/0b/cf/dolphin-master-2612-106-x64.7z",
+    "hash": "4f8693a35b589ed3d70c6c99f3adc3d21861cba9521a6224fdc3e223bcd75e05",
     "extract_dir": "Dolphin-x64",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\")) {",
